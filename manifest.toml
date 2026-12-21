@@ -16,7 +16,7 @@ license = "AGPL-3.0-only"
 website = "https://www.solidping.io"
 demo = "https://solidping.io/demo"
 admindoc = "https://solidping.io/docs"
-code = "https://github.com/fclairamb/solidping"
+code = "https://github.com/solidping/solidping"
 
 [integration]
 yunohost = ">= 12.1.17"
@@ -59,9 +59,9 @@ ram.runtime = "150M"
 [resources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/fclairamb/solidping/releases/download/v0.69.2/solidping-linux-amd64.gz"
+    amd64.url = "https://github.com/solidping/solidping/releases/download/v0.69.2/solidping-linux-amd64.gz"
     amd64.sha256 = "1ae82e96773624ce62af08b220c91f477adf2e00e83a206836cb5df38c68e61b"
-    arm64.url = "https://github.com/fclairamb/solidping/releases/download/v0.69.2/solidping-linux-arm64.gz"
+    arm64.url = "https://github.com/solidping/solidping/releases/download/v0.69.2/solidping-linux-arm64.gz"
     arm64.sha256 = "64e479614f92f9a18356c4e2f5fc30a740e79a11ab09f057a1626eb0239af2af"
     # The release asset is a gzipped binary, not an archive: it is unpacked
     # in _common.sh.
